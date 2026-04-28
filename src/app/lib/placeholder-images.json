@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "City traffic at night with emergency lights",
+      "imageUrl": "https://picsum.photos/seed/lifelane1/1200/800",
+      "imageHint": "city traffic"
+    },
+    {
+      "id": "ambulance",
+      "description": "Modern ambulance vehicle",
+      "imageUrl": "https://picsum.photos/seed/lifelane2/600/400",
+      "imageHint": "ambulance"
+    },
+    {
+      "id": "fire-truck",
+      "description": "Fire truck in action",
+      "imageUrl": "https://picsum.photos/seed/lifelane3/600/400",
+      "imageHint": "fire truck"
+    },
+    {
+      "id": "map-placeholder",
+      "description": "City map interface overview",
+      "imageUrl": "https://picsum.photos/seed/lifelane4/800/600",
+      "imageHint": "city map"
+    }
+  ]
+}
